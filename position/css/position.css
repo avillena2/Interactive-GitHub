@@ -121,6 +121,10 @@ z-index: 99;
 
 }
 
+.dropdown {
+    position: relative;
+}
+
 
 /* ------------ custom styles ------------ */
 
