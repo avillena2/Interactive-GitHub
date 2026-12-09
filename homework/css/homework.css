@@ -147,3 +147,20 @@ right: 1%;}
 
 
 
+.home-logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    transition-duration: 1s;
+
+}
+
+.home-logo img {
+    width: 80px;
+    height: auto;
+    display: block;
+}
+
+.home-logo:hover {
+transform: scale(1.5);
+}
