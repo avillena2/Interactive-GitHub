@@ -238,3 +238,24 @@ footer {
         font-size: 1.4em;
     }
 }
+
+.about-layout {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 20px;
+}
+
+.about-video {
+flex: 0 0 45%;}
+
+.about-text {
+    flex: 1 1 45%;
+}
+
+.about-video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
